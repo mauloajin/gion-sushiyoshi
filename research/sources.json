@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 1,
+    "cid": "12954555102248863218",
+    "name": "祇園 鮨よし",
+    "address": "〒605-0078 京都府京都市東山区富永町１３２ おかるびる 2F",
+    "phone": "075-561-0887",
+    "hours": "昼12:00〜14:30／夜17:00〜23:00（夜L.O.22:30）",
+    "closed": "日曜日"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=12954555102248863218",
+    "https://gionsushiyoshi.com/",
+    "https://gionsushiyoshi.com/access.html",
+    "https://gionsushiyoshi.com/policy.html",
+    "https://tabelog.com/kyoto/A2601/A260301/26036304/party/",
+    "https://tabelog.com/kyoto/A2601/A260301/26036304/party/260750654"
+  ],
+  "photoSource": {
+    "folder": "1RG8e6tamBlVb9BRcE-oWB01646spEHE_",
+    "hero": {
+      "driveId": "1B74ANiHRAWF8rpmjBPxzajQjhfH0EC7Q",
+      "title": "17_祇園_鮨よし_寿司_花を添えた握り.jpg",
+      "width": 1200,
+      "height": 800
+    },
+    "detail": {
+      "driveId": "1x2dWK8zdeZdfpmnPW28_708F_jHN5jMc",
+      "title": "18_祇園_鮨よし_寿司_落ち着いたテーブル席.jpg",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "omissions": [
+    "昼の終了時刻は公式サイトの15時ではなく、現在のGoogle公開表記14時30分に統一。",
+    "媒体によって違う大将の経験年数や極コースの固定品数は掲載せず。",
+    "英語メニュー・英語対応スタッフは未確認のため掲載せず。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
